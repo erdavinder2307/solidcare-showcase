@@ -1,4 +1,15 @@
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="SolidCare: clinic operations in one web app" width="100%">
+</p>
+
 # SolidCare
+
+<p>
+  <a href="https://solidcare.org"><img alt="Website" src="https://img.shields.io/badge/Website-solidcare.org-2563EB"></a>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=white">
+</p>
 
 A healthcare operations platform for clinics in India: patient registration, appointments and the waiting-room queue,
 the doctor's consultation, prescriptions, lab orders, GST billing and reports, in one web app with role-based access
@@ -14,6 +25,22 @@ Made by Solidev Electrosoft, a small product studio in India: https://solidevele
 - https://solidcare.org
 
 SolidCare runs in the browser. A mobile app is planned; it is not available yet.
+
+## Screenshots
+
+Screenshots from the product website, solidcare.org.
+
+<p align="center">
+  <img src="docs/media/screen-1.jpg" alt="Overview: One platform for the front desk, doctors and billing" width="100%"><br>
+  <b>Overview</b>: One platform for the front desk, doctors and billing
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/screen-2.jpg" alt="Modules: Registry, queue, consultations, e-prescriptions, billing"><br><b>Modules</b>: Registry, queue, consultations, e-prescriptions, billing</td>
+    <td align="center" width="50%"><img src="docs/media/screen-3.jpg" alt="Platform: Role-based workspaces and Indian data residency"><br><b>Platform</b>: Role-based workspaces and Indian data residency</td>
+  </tr>
+</table>
 
 ## What it does
 

@@ -124,25 +124,25 @@ Design rules that run through the code:
 
 ## Tech stack
 
-| Layer | Technology | Version |
-|---|---|---|
-| Backend | Python | 3.11+ |
-| Backend | FastAPI, Uvicorn | 0.115 / 0.32 |
-| Backend | SQLAlchemy (async) with asyncpg, Alembic migrations | 2.0 / 0.30 / 1.14 |
-| Backend | Pydantic, pydantic-settings | 2.10 / 2.6 |
-| Backend | Celery background jobs, Redis client | 5.4 / 5.2 |
-| Backend | pyotp (two-step codes), passlib with bcrypt (passwords) | 2.9 / 1.7 |
-| Backend | ReportLab (PDFs) | 4.2 |
-| Data | PostgreSQL; Redis for cache and job queue | - |
-| Web | React, TypeScript, Vite | 19 / 5.6 / 6 |
-| Web | Material UI | 6 |
-| Web | TanStack Query, React Router, Zustand | 5 / 7 / 5 |
-| Web | React Hook Form with Zod validation, Axios | 7 / 3 / 1 |
-| Web | Recharts (reports), date-fns, Day.js | 2 / 4 / 1 |
-| Mobile (planned) | Flutter | - |
-| Tests | pytest with pytest-asyncio (API); Vitest and Playwright end-to-end (web) | 8 / 2 / 1.60 |
-| CI | GitHub Actions | - |
-| Local dev | Docker Compose | - |
+| Layer | Technology |
+|---|---|
+| Backend | Python |
+| Backend | FastAPI, Uvicorn |
+| Backend | SQLAlchemy (async) with asyncpg, Alembic migrations |
+| Backend | Pydantic, pydantic-settings |
+| Backend | Celery background jobs, Redis client |
+| Backend | pyotp (two-step codes), passlib with bcrypt (passwords) |
+| Backend | ReportLab (PDFs) |
+| Data | PostgreSQL; Redis for cache and job queue |
+| Web | React, TypeScript, Vite |
+| Web | Material UI |
+| Web | TanStack Query, React Router, Zustand |
+| Web | React Hook Form with Zod validation, Axios |
+| Web | Recharts (reports), date-fns, Day.js |
+| Mobile (planned) | Flutter |
+| Tests | pytest with pytest-asyncio (API); Vitest and Playwright end-to-end (web) |
+| CI | GitHub Actions |
+| Local dev | Docker Compose |
 
 ## How we build
 
